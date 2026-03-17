@@ -1,0 +1,6 @@
+Menu
+Sandwich, 4.85
+Pizza, 2.25
+Fries, 2.00
+Chips, 1.52
+Soda, 1.50
